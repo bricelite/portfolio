@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melkior Zounon — Développeur web & logiciel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="bg-blob b1"></div>
+<div class="bg-blob b2"></div>
+<div class="bg-grid"></div>
+
+<nav id="nav">
+  <div class="logo"><span class="brace">&lt;/&gt;</span> Melkior</div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#projets">Projets</a>
+    <a href="#process">Process</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="btn btn-primary btn-small magnetic">Démarrer un projet</a>
+</nav>
+
+<header class="hero" id="accueil">
+  <div class="hero-left">
+    <div class="badge reveal">
+      <span class="badge-dot"></span>
+      Disponible pour projets freelance &amp; stage académique
+    </div>
+    <h1 class="reveal">Je conçois des <span class="accent">sites</span> et<br><span class="accent">applications web</span><br>pensés pour votre besoin.</h1>
+    <p class="hero-text reveal">Étudiant en Systèmes Informatiques et Logiciels, je conçois et développe des sites vitrines, applications métier et systèmes de gestion sur-mesure — de l'analyse de votre besoin jusqu'à la mise en ligne.</p>
+    <div class="cta-row reveal">
+      <a href="#contact" class="btn btn-primary magnetic">Démarrer un projet →</a>
+      <a href="#projets" class="btn btn-ghost magnetic">Voir mes réalisations</a>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><div class="num" data-count="5">0</div><div class="lbl">Projets livrés</div></div>
+      <div class="stat"><div class="num" data-count="10">0</div><div class="lbl">Technologies maîtrisées</div></div>
+      <div class="stat"><div class="num" data-count="24">0</div><div class="lbl">Heures de réponse</div></div>
+    </div>
+  </div>
+
+  <div class="hero-right reveal">
+    <div class="portrait-card">
+      <div class="portrait-glow"></div>
+
+      <div class="orbit-field">
+        <div class="sat" style="--dur:16s; animation-delay:0s;"><div class="chip">PY</div></div>
+        <div class="sat" style="--dur:16s; animation-delay:-4s;"><div class="chip">PHP</div></div>
+        <div class="sat" style="--dur:16s; animation-delay:-8s;"><div class="chip">JS</div></div>
+        <div class="sat" style="--dur:16s; animation-delay:-12s;"><div class="chip">SQL</div></div>
+        <div class="sat rev" style="--dur:22s; animation-delay:-2s;"><div class="chip">C++</div></div>
+        <div class="sat rev" style="--dur:22s; animation-delay:-13s;"><div class="chip">GIT</div></div>
+      </div>
+
+      <div class="portrait-ring">
+        <img src="photo.png" alt="Melkior Zounon" class="portrait-img">
+      </div>
+      <div class="code-panel">
+        <div class="code-bar">
+          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+          <span class="code-file">projet.js</span>
+        </div>
+        <div class="code-body">
+          <div class="cline"><span class="kw">const</span> <span class="cls">projet</span> <span class="op">=</span> {</div>
+          <div class="cline">&nbsp;&nbsp;client<span class="op">:</span> <span class="str">"vous"</span>,</div>
+          <div class="cline">&nbsp;&nbsp;status<span class="op">:</span> <span class="str">"en ligne ✓"</span></div>
+          <div class="cline">};</div>
+          <div class="cline typing"><span class="caret">&nbsp;</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="line"></div>défiler</div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Python</span><span>•</span><span>PHP</span><span>•</span><span>JavaScript</span><span>•</span>
+    <span>MySQL</span><span>•</span><span>C++</span><span>•</span><span>SQLite</span><span>•</span>
+    <span>UML / MERISE</span><span>•</span><span>Git</span><span>•</span><span>TCP/IP</span><span>•</span>
+    <span>React.js</span><span>•</span>
+    <span>Python</span><span>•</span><span>PHP</span><span>•</span><span>JavaScript</span><span>•</span>
+    <span>MySQL</span><span>•</span><span>C++</span><span>•</span><span>SQLite</span><span>•</span>
+    <span>UML / MERISE</span><span>•</span><span>Git</span><span>•</span><span>TCP/IP</span><span>•</span>
+    <span>React.js</span><span>•</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="eyebrow reveal">01 · services</div>
+  <h2 class="sec-title reveal">Ce que je peux construire pour vous</h2>
+  <div class="services-grid reveal">
+    <div class="service-card tilt">
+      <div class="service-icon">◆</div>
+      <h3>Site vitrine &amp; landing page</h3>
+      <p>Un site rapide, responsive et animé pour présenter votre activité, vos produits ou votre profil — pensé pour convertir vos visiteurs.</p>
+      <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
+    </div>
+    <div class="service-card tilt">
+      <div class="service-icon">▣</div>
+      <h3>Application web sur-mesure</h3>
+      <p>Une application adaptée à votre activité : espace client, back-office, gestion de contenu — avec une base de données pensée pour durer.</p>
+      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">React.js</span></div>
+    </div>
+    <div class="service-card tilt">
+      <div class="service-icon">▤</div>
+      <h3>Système de gestion</h3>
+      <p>Digitalisez un processus métier — stocks, dossiers, inscriptions — avec une modélisation de données rigoureuse (MERISE/UML) en amont.</p>
+      <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">MCD/MLD</span></div>
+    </div>
+    <div class="service-card tilt">
+      <div class="service-icon">◈</div>
+      <h3>Maintenance &amp; réseaux</h3>
+      <p>Configuration, dépannage et suivi technique — installation, adressage réseau, mises à jour et corrections après mise en ligne.</p>
+      <div class="tags"><span class="tag">TCP/IP</span><span class="tag">Linux</span><span class="tag">Support</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="eyebrow reveal">02 · process</div>
+  <h2 class="sec-title reveal">Comment on travaille ensemble</h2>
+  <div class="steps reveal">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h3>Échange</h3>
+      <p>On discute de votre besoin, vos objectifs et votre budget — par message ou par appel.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h3>Proposition</h3>
+      <p>Je vous propose une architecture, un périmètre et un délai clairs avant de commencer.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h3>Développement</h3>
+      <p>Je construis par étapes, avec des points d'avancement réguliers pour ajuster si besoin.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <h3>Livraison</h3>
+      <p>Mise en ligne, explications sur le fonctionnement, et disponibilité pour les ajustements.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="eyebrow reveal">03 · réalisations</div>
+  <h2 class="sec-title reveal">Preuves de concept</h2>
+  <p class="sec-sub reveal">Des projets académiques et personnels qui montrent comment j'aborde un problème — de l'analyse au code.</p>
+  <div class="projects-grid reveal">
+
+    <article class="proj-card tilt">
+      <span class="badge-status">Terminé</span>
+      <h3>Système de gestion des étudiants</h3>
+      <p>Application de bureau pour centraliser inscriptions, modifications et recherches, avec persistance des données en base SQLite.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">SQLite</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/bricelite/Gestion-etudiants" target="_blank" rel="noopener" class="proj-link">Code&nbsp;source ↗</a>
+      </div>
+    </article>
+
+    <article class="proj-card tilt">
+      <span class="badge-status">Terminé</span>
+      <h3>Système de gestion immobilière</h3>
+      <p>Suivi des propriétaires, locataires, biens et contrats — développé en C++ avec une modélisation orientée objet complète.</p>
+      <div class="tags"><span class="tag">C++</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/bricelite" target="_blank" rel="noopener" class="proj-link">Voir&nbsp;sur&nbsp;GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="proj-card tilt">
+      <span class="badge-status">Terminé</span>
+      <h3>Blog dynamique</h3>
+      <p>Site de contenu de bout en bout : front-end HTML/CSS/JS, back-end PHP connecté à une base MySQL pour la gestion des articles.</p>
+      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/bricelite/site_web_ecole" target="_blank" rel="noopener" class="proj-link">Code&nbsp;source ↗</a>
+      </div>
+    </article>
+
+    <article class="proj-card tilt">
+      <span class="badge-status">Terminé</span>
+      <h3>Gestion des soutenances universitaires</h3>
+      <p>Analyse et modélisation complètes (Merise/UML) pour organiser les données d'étudiants, jurys, salles et soutenances.</p>
+      <div class="tags"><span class="tag">MERISE</span><span class="tag">UML</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/bricelite" target="_blank" rel="noopener" class="proj-link">Voir&nbsp;sur&nbsp;GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="proj-card tilt wide">
+      <span class="badge-status live">En cours</span>
+      <h3>Application web de gestion des services SEZY</h3>
+      <p>Mon projet le plus ambitieux à ce jour : une application complète pour gérer clients, paiements, dossiers et suivi de colis — de l'analyse des besoins au développement des modules.</p>
+      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span></div>
+      <div class="proj-links">
+        <span class="proj-link disabled">Dépôt privé 🔒</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="competences">
+  <div class="eyebrow reveal">04 · compétences</div>
+  <h2 class="sec-title reveal">Boîte à outils</h2>
+  <div class="skill-groups reveal">
+    <div class="skill-card">
+      <h3><span class="dot"></span>Programmation</h3>
+      <div class="tags">
+        <span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span>
+        <span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">Java (notions)</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3><span class="dot"></span>Développement Web</h3>
+      <div class="tags">
+        <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+        <span class="tag">PHP</span><span class="tag">WordPress</span><span class="tag">React.js</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3><span class="dot"></span>Bases de données</h3>
+      <div class="tags">
+        <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">SQLite</span>
+        <span class="tag">Modélisation BDD</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3><span class="dot"></span>Analyse &amp; conception</h3>
+      <div class="tags">
+        <span class="tag">UML</span><span class="tag">MERISE</span><span class="tag">MCD</span>
+        <span class="tag">MLD</span><span class="tag">Cahier des charges</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3><span class="dot"></span>Systèmes &amp; réseaux</h3>
+      <div class="tags">
+        <span class="tag">Windows/Linux</span><span class="tag">TCP/IP</span><span class="tag">Adressage IP</span>
+        <span class="tag">LAN</span><span class="tag">Maintenance</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3><span class="dot"></span>Outils</h3>
+      <div class="tags">
+        <span class="tag">Git / GitHub</span><span class="tag">VS Code</span><span class="tag">Code::Blocks</span>
+        <span class="tag">Dev-C++</span><span class="tag">XAMPP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="cta-banner-inner reveal">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>Site vitrine, application métier, système de gestion — parlons-en et voyons comment le construire.</p>
+    <a href="#contact" class="btn btn-primary magnetic">Démarrer un projet →</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="eyebrow reveal" style="justify-content:center;">05 · contact</div>
+  <h2 class="reveal">Racontez-moi votre projet</h2>
+  <p class="reveal">Remplissez le formulaire ci-dessous — il ouvre directement votre messagerie avec les infos pré-remplies. Vous pouvez aussi me contacter en direct.</p>
+
+  <form class="contact-form reveal" id="contactForm">
+    <div class="form-row">
+      <input type="text" id="fName" placeholder="Votre nom" required>
+      <input type="email" id="fEmail" placeholder="Votre e-mail" required>
+    </div>
+    <select id="fType">
+      <option value="Site vitrine">Site vitrine / landing page</option>
+      <option value="Application web sur-mesure">Application web sur-mesure</option>
+      <option value="Système de gestion">Système de gestion</option>
+      <option value="Maintenance &amp; réseaux">Maintenance &amp; réseaux</option>
+      <option value="Autre">Autre</option>
+    </select>
+    <textarea id="fMsg" placeholder="Décrivez votre projet en quelques lignes..." rows="4" required></textarea>
+    <button type="submit" class="btn btn-primary magnetic">Envoyer ma demande →</button>
+  </form>
+
+  <div class="contact-links reveal">
+    <a href="tel:0169060872">01 69 06 08 72</a>
+    <a href="mailto:melkiorzounon@gmail.com">melkiorzounon@gmail.com</a>
+    <a href="https://github.com/Bricelite" target="_blank" rel="noopener">github.com/Bricelite</a>
+  </div>
+  <div class="foot-meta">Agla, Bénin — © 2026 Melkior Zounon</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
